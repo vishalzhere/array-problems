@@ -33,6 +33,3 @@
 31. Find Equilibrium Index
 32. Find Maximum Product Pair
 33. Find Maximum Difference (j > i)
-
-
-this repo
