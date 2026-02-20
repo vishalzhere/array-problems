@@ -1,6 +1,6 @@
 #rotate an array by k positions
 
-def rotate(self, nums, k):
+def rotate(nums, k):
         n = len(nums)
         k = k % n   
 
@@ -13,3 +13,10 @@ def rotate(self, nums, k):
         reverse(0, n - 1)
         reverse(0, k - 1)
         reverse(k, n - 1)
+
+        return nums
+
+nums = [1,2,3,4,5,6]
+k = 4
+print(rotate(nums,k))
+
